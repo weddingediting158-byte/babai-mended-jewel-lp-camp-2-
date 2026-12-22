@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR BABAI TRADER | Official Telegram Community</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1695247165714609');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1695247165714609&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-font-smoothing: antialiased; }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #f3f6f4;
+            background-image:
+                radial-gradient(circle at 0% 0%, rgba(16, 185, 129, 0.12), transparent 45%),
+                radial-gradient(circle at 100% 100%, rgba(6, 95, 70, 0.1), transparent 45%);
+            color: #111827;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 14px;
+        }
+        .sheet {
+            max-width: 420px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 26px;
+            overflow: hidden;
+            border: 1px solid #d1fae5;
+            box-shadow: 0 22px 50px rgba(6, 78, 59, 0.1);
+        }
+        .cover-banner {
+            height: 86px;
+            background: linear-gradient(135deg, #064e3b 0%, #047857 55%, #10b981 100%);
+            position: relative;
+            display: flex;
+            justify-content: flex-end;
+            align-items: flex-start;
+            padding: 14px 16px;
+        }
+        .live-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.16);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            color: #ffffff;
+            font-size: 10.5px;
+            font-weight: 700;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            padding: 5px 11px;
+            border-radius: 999px;
+        }
+        .live-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #6ee7b7;
+            box-shadow: 0 0 8px #6ee7b7;
+            animation: blink 1.4s infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.35; }
+        }
+        .content {
+            padding: 0 20px 22px;
+        }
+        .profile-top {
+            display: flex;
+            align-items: flex-end;
+            gap: 14px;
+            margin-top: -42px;
+            margin-bottom: 18px;
+            position: relative;
+            z-index: 2;
+        }
+        .logo-box {
+            width: 88px;
+            height: 88px;
+            border-radius: 22px;
+            background: #ffffff;
+            padding: 4px;
+            box-shadow: 0 10px 24px rgba(6, 78, 59, 0.16);
+            flex-shrink: 0;
+        }
+        .logo-box img {
+            width: 100%;
+            height: 100%;
+            border-radius: 18px;
+            object-fit: cover;
+            display: block;
+        }
+        .title-block {
+            padding-bottom: 4px;
+            text-align: left;
+        }
+        .channel-name {
+            font-family: 'Sora', sans-serif;
+            font-size: 20px;
+            font-weight: 800;
+            color: #064e3b;
+            letter-spacing: -0.3px;
+            line-height: 1.2;
+        }
+        .channel-sub {
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #6b7280;
+            margin-top: 3px;
+        }
+        .cta-btn {
+            width: 100%;
+            padding: 15px 20px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            color: #ffffff;
+            text-decoration: none;
+            font-family: 'Sora', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 10px 24px rgba(5, 150, 105, 0.32);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+            margin-bottom: 20px;
+        }
+        .cta-btn:hover {
+            box-shadow: 0 14px 28px rgba(5, 150, 105, 0.42);
+        }
+        .cta-btn:active {
+            transform: scale(0.98);
+        }
+        .cta-btn svg {
+            width: 19px;
+            height: 19px;
+            fill: #ffffff;
+            flex-shrink: 0;
+        }
+        .grid-heading {
+            font-family: 'Sora', sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #047857;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+        .bento-card {
+            background: #f8faf9;
+            border: 1px solid #e5ece8;
+            border-radius: 16px;
+            padding: 13px 12px;
+            text-align: left;
+        }
+        .bento-icon {
+            width: 30px;
+            height: 30px;
+            border-radius: 10px;
+            background: #d1fae5;
+            color: #047857;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 8px;
+        }
+        .bento-icon svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+        .bento-title {
+            font-family: 'Sora', sans-serif;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 3px;
+        }
+        .bento-desc {
+            font-size: 11px;
+            font-weight: 500;
+            color: #6b7280;
+            line-height: 1.35;
+        }
+        .trust-strip {
+            background: #ecfdf5;
+            border: 1px dashed #6ee7b7;
+            border-radius: 12px;
+            padding: 9px 12px;
+            font-size: 11.5px;
+            font-weight: 600;
+            color: #065f46;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        .disclaimer {
+            font-size: 10px;
+            color: #9ca3af;
+            line-height: 1.5;
+            text-align: center;
+            border-top: 1px solid #f3f4f6;
+            padding-top: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sheet">
+        <div class="cover-banner">
+            <div class="live-tag">
+                <span class="live-dot"></span>
+                Free VIP Access
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="profile-top">
+                <div class="logo-box">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-10-b9f02ed3-3058-4828-971a-a4bdbf677e9c.jpg" alt="MR BABAI TRADER">
+                </div>
+                <div class="title-block">
+                    <h1 class="channel-name">MR BABAI TRADER</h1>
+                    <p class="channel-sub">Official Trading &amp; Signals Hub</p>
+                </div>
+            </div>
+
+            <a id="join-btn" class="cta-btn" href="https://t.me/+O_mcQr9MIBhmYWY1">
+                <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                <span>Join Telegram Now</span>
+            </a>
+
+            <div class="grid-heading">Inside The Channel</div>
+            <div class="bento-grid">
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 24 24"><path d="M3.5 18.49l6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z"/></svg>
+                    </div>
+                    <div class="bento-title">Daily Signals</div>
+                    <div class="bento-desc">Live real &amp; OTC market sureshot calls</div>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+                    </div>
+                    <div class="bento-title">Live Sessions</div>
+                    <div class="bento-desc">High-accuracy daily trading sessions</div>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+                    </div>
+                    <div class="bento-title">Loss Recovery</div>
+                    <div class="bento-desc">Structured risk &amp; recovery guidance</div>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+                    </div>
+                    <div class="bento-title">Compounding</div>
+                    <div class="bento-desc">Step-by-step VIP growth sessions</div>
+                </div>
+            </div>
+
+            <div class="trust-strip">
+                100% Free to Join • Instant Telegram Channel Access
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>Disclaimer:</strong> This site is not a part of Facebook or Meta Platforms, Inc. Not endorsed by Meta in any way.</p>
+                <p style="margin-top: 4px;">Trading involves financial risk. Educational &amp; community purpose only.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const btn = document.getElementById('join-btn');
+            let fired = false;
+
+            btn.addEventListener('click', function () {
+                if (!fired && typeof window.fbq === 'function') {
+                    fired = true;
+                    window.fbq('track', 'Subscribe');
+                }
+            });
+        })();
+    </script>
+
+</body>
+</html>
